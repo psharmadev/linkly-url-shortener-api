@@ -348,9 +348,17 @@ The Linkly API Postman collection is available in the repository.
 
 Import the collection from:
 
-```text
-postman/Linkly.postman_collection.json
-```
+`postman/Linkly.postman_collection.json`
+
+The collection includes requests for:
+
+- Health check
+- Create short URL
+- Redirect URL
+- Get all URLs
+- Delete URL
+- Individual URL analytics
+- Overall analytics
 
 The collection contains requests for testing URL creation, redirection, URL management, and analytics.
 
